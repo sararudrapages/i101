@@ -1,0 +1,22 @@
+div{ 
+    background-color: lightblue;
+}
+
+.font-weight {
+    font-weight: bold;
+}
+
+.color {
+    color: darkblue;
+}
+
+.heading{
+    margin: 20px;
+    color:darkolivegreen;
+}
+
+.content {
+    border-style: dashed;
+    border-width: 3px;
+    border-color: darkslategrey;
+}
