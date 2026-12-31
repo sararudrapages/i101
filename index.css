@@ -20,3 +20,13 @@ div{
     border-width: 3px;
     border-color: darkslategrey;
 }
+
+.return-profile {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-family: "Courier New", monospace;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: underline;
+}
